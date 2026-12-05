@@ -3,6 +3,7 @@
 	"changelog": "@changesets/cli/changelog",
 	"commit": false,
 	"fixed": [["@unional/async-context", "async-fp"]],
+	"format": false,
 	"access": "public",
 	"baseBranch": "main"
 }
