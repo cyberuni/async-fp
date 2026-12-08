@@ -72,7 +72,7 @@
 		"w": "pnpm test:watch"
 	},
 	"dependencies": {
-		"type-plus": "8.0.1"
+		"type-plus": "8.0.2"
 	},
 	"devDependencies": {
 		"@repobuddy/typescript": "^2.2.2",
