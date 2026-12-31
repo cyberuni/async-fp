@@ -225,8 +225,8 @@ importers:
         specifier: ^7.0.0
         version: 7.0.2
       type-plus:
-        specifier: 8.0.2
-        version: 8.0.2(typescript@7.1.2)
+        specifier: 8.0.3
+        version: 8.0.3(typescript@7.1.2)
     devDependencies:
       '@repobuddy/typescript':
         specifier: ^2.2.2
@@ -278,8 +278,8 @@ importers:
         specifier: ^0.23.0
         version: 0.23.13(typescript@7.1.2)
       type-plus:
-        specifier: 8.0.2
-        version: 8.0.2(typescript@7.1.2)
+        specifier: 8.0.3
+        version: 8.0.3(typescript@7.1.2)
       vitest:
         specifier: ^5.0.0
         version: 5.1.2(@types/node@24.19.5)(@vitest/coverage-v8@5.1.2)(vite@8.4.6(@types/node@24.19.5)(jiti@2.7.0)(yaml@2.9.1))
@@ -287,8 +287,8 @@ importers:
   packages/gizmo:
     dependencies:
       type-plus:
-        specifier: 8.0.2
-        version: 8.0.2(typescript@7.1.2)
+        specifier: 8.0.3
+        version: 8.0.3(typescript@7.1.2)
     devDependencies:
       '@repobuddy/typescript':
         specifier: ^2.2.2
@@ -1833,8 +1833,8 @@ packages:
     resolution: {integrity: sha512-ISA2d/v3zKaj1OCzV+KX6kAzjU44x0+1p6YrP+NYWzxm7L4CoXwxFAJhzpWEsMmTwOs8bFiV8ms8olpu8QTY0w==}
     hasBin: true
 
-  type-plus@8.0.2:
-    resolution: {integrity: sha512-Y0Eys26vKdGKpBeq9oltixF+PSd1S4JQn55CrbM/Emp1TV4uOid/KuGGf/sB66N61JU1nTJgJMGwOGDBX1mIgg==}
+  type-plus@8.0.3:
+    resolution: {integrity: sha512-0uC6w43BvlHUpcaAOuYIx3vdKO2qPqcSFzVKfWoJTGGoBVYgVzSE/KgGwylvxAj0WCzrWx05M2XPkiXDcFqgHw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       typescript: '>= 5.4.0'
@@ -2734,7 +2734,7 @@ snapshots:
       path-equal: 1.2.9
       satisfier: 5.4.7
       tersify: 4.0.9
-      type-plus: 8.0.2(typescript@7.1.2)
+      type-plus: 8.0.3(typescript@7.1.2)
     transitivePeerDependencies:
       - typescript
 
@@ -3276,7 +3276,7 @@ snapshots:
       '@turbo/windows-64': 2.11.17
       '@turbo/windows-arm64': 2.11.17
 
-  type-plus@8.0.2(typescript@7.1.2):
+  type-plus@8.0.3(typescript@7.1.2):
     dependencies:
       unpartial: 1.0.8
     optionalDependencies:
